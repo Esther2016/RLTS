@@ -1,0 +1,15 @@
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class ContactController extends Controller
+{
+    public function send(Request $request)
+    {
+        // Save message (you'll connect DB later)
+
+        return response()->json([
+            'message' => 'Message sent successfully'
+        ]);
+    }
+}
